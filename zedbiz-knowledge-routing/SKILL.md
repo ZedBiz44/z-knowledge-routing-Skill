@@ -19,6 +19,18 @@ If a matching canonical page or record exists, update it instead of creating a d
 
 Create a new page only when no suitable record exists, the existing record is about a different item, or the new work needs a separate source or research record.
 
+## Small-Bite Default
+For a new broad research topic or first assignment, route the work as a small first bite before creating a large knowledge package.
+
+Do:
+
+- Search for existing wiki and Notion records.
+- Choose the one best destination for the first useful artifact.
+- Create or update at most one useful durable record unless Jack explicitly asks for a full staged rollout.
+- Report the recommended next bite when the topic needs deeper research, more artifacts, Notion publishing, or Z-Connections.
+
+Do not trigger wiki research, Notion publishing, and Z-Connections all in one pass unless Jack clearly asks for full staged research or tells the agent to continue after the first bite.
+
 ## Routing Questions
 Ask these questions in order.
 
