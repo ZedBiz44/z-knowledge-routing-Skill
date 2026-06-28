@@ -58,6 +58,22 @@ A folder page, category page, backlink, page title, or text note is not enough.
 
 After publishing, refetch the Notion page and confirm its ancestor path shows the expected Core Master data source or database.
 
+## Core Master Plus Memory Wiki Mirror Rule
+Every durable record created or updated in a Notion Core Master Database must have a corresponding Memory Wiki entry for agent retrieval.
+
+Use this pairing:
+
+- People, companies, clients, prospects, tools, platforms, products, services, offers, projects, and other durable nouns: create or update a Memory Wiki `entities/` page.
+- Ideas, frameworks, reusable methods, policies, strategies, and patterns: create or update a Memory Wiki `concepts/` page.
+- Research conclusions, comparisons, recommendations, and decision summaries: create or update a Memory Wiki `syntheses/` page.
+- Raw imported evidence, transcripts, URLs, and source notes: create or update a Memory Wiki `sources/` page.
+
+For any Notion People record, create or update the matching Memory Wiki entity page in the same run. Use `wiki/entities/<person-slug>.md` unless the active wiki instructions require a more specific people subfolder.
+
+Do not treat a Core Master Notion record as complete until the mirror wiki page exists, is source-backed as far as the evidence allows, and is included in the completion report.
+
+If a Notion tool works but the wiki mutation tool is missing or limited, create the Memory Wiki Markdown file manually with proper frontmatter. If the wiki cannot be written, stop before bulk-creating Core Master records and report the blocker for Jack's decision. Do not create a large batch of Notion Core Master records and leave the wiki mirrors as an unapproved follow-up.
+
 ## Verification Boundaries
 Keep these checks separate in analysis and in the completion report:
 
@@ -86,6 +102,7 @@ Do not store throwaway drafts, one-time calculations, empty notes, duplicate rec
 For ZedBiz knowledge filing tasks, include this block or a close equivalent:
 
 - Final Notion parent: fetched ancestor path and database/data source name.
+- Core Master/Wiki mirror: exact Notion Core Master page paired with exact Memory Wiki file for each durable record.
 - Standard wiki lint: exact `Errors` and `Warnings` count.
 - Per-file wiki warnings: list any warning for the changed file.
 - ZedBiz custom frontmatter lint: exact report result and whether changed files appear.
