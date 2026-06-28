@@ -23,21 +23,18 @@ Create a new page only when no suitable record exists, the existing record is ab
 Ask these questions in order.
 
 ### Is this specific to one agent's conversations, relationships, or role-specific working notes?
-If yes, save it to that agent's personal wiki.
+If yes, save it to that agent's personal wiki and the memory-wiki skill.
 
-Use `entities/` for durable nouns such as people, organizations, tools, clients, prospects, projects, products, or offers.
-
-Use `concepts/` for role-specific working methods, preferences, frameworks, or reusable ideas.
+sources/ for imported raw material and bridge-backed pages
+entities/ for durable things, people, systems, projects, and objects
+concepts/ for ideas, abstractions, patterns, and policies
+syntheses/ for compiled summaries and maintained rollups
+reports/ for generated dashboards
 
 ### Is this company knowledge the wider ZedBiz team should reuse?
 If yes, use the `zedbiz-wiki-research` skill to save it into the shared OpenClaw Memory Wiki.
 
 If the result should also be human-readable for Jack or the ZedBiz team, also use the `zedbiz-notion-knowledge-publishing` skill.
-
-### Is this primarily a human-facing operating record?
-If yes, use the `zedbiz-notion-knowledge-publishing` skill.
-
-Examples include business summaries, dashboard records, research pages, SOP records, review pages, and pages that need Notion database properties.
 
 ### Is this temporary session-only context?
 If yes, do not create durable wiki or Notion records unless the user asks for it.
