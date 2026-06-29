@@ -56,7 +56,9 @@ When a Notion Core Master Database is required, the item must be created in or m
 
 A folder page, category page, backlink, page title, or text note is not enough.
 
-After publishing, refetch the Notion page and confirm its ancestor path shows the expected Core Master data source or database.
+Every Core Master Database row must also have `Z-Knowledge` filled when that property exists. Treat a blank `Z-Knowledge` value as incomplete, even if the page is in the correct database.
+
+After publishing, refetch the Notion page and confirm its ancestor path shows the expected Core Master data source or database and that `Z-Knowledge` is populated when available.
 
 ## Core Master Plus Memory Wiki Mirror Rule
 Every durable record created or updated in a Notion Core Master Database must have a corresponding Memory Wiki entry for agent retrieval.
@@ -102,6 +104,7 @@ Do not store throwaway drafts, one-time calculations, empty notes, duplicate rec
 For ZedBiz knowledge filing tasks, include this block or a close equivalent:
 
 - Final Notion parent: fetched ancestor path and database/data source name.
+- Z-Knowledge: populated value, or the exact missing option/value that requires Jack's review.
 - Core Master/Wiki mirror: exact Notion Core Master page paired with exact Memory Wiki file for each durable record.
 - Standard wiki lint: exact `Errors` and `Warnings` count.
 - Per-file wiki warnings: list any warning for the changed file.
