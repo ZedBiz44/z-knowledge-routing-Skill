@@ -31,6 +31,20 @@ Do:
 
 Do not trigger wiki research, Notion publishing, and Z-Connections all in one pass unless Jack clearly asks for full staged research or tells the agent to continue after the first bite.
 
+## External Memory Provider Interaction Rule
+
+Use the active external memory provider as working memory, not as the final source of truth.
+
+- Use Hindsight for shared working memory across related agents or groups.
+- Use Mem0 for preferences, decisions, lessons learned, and handoff cues.
+- Use LanceDB for semantic recall and search across an agent's working memory.
+- Check the applicable provider first when recent context may prevent duplicate work, then verify important claims against live state and durable sources.
+- Leave temporary context in working memory. Promote anything stable, reusable, operational, or worth future agent retrieval into the smallest suitable source-backed Memory Wiki artifact.
+- When Jack or other ZedBiz humans need to review, use, decide on, or act from the knowledge, also create or update the correct Z-Knowledge Notion record with its required properties and sources.
+- Do not copy raw conversations or full durable documents into an external provider. Store a compact memory or pointer and keep the reviewed artifact in Memory Wiki or Z-Knowledge.
+
+External memory may surface context, patterns, or prior decisions, but durable ZedBiz knowledge is not complete until it is promoted to the correct Memory Wiki artifact and, when human review or use is needed, the correct Z-Knowledge Notion record.
+
 ## Routing Questions
 Ask these questions in order.
 
