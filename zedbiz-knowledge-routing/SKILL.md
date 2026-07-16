@@ -33,15 +33,19 @@ Do not trigger wiki research, Notion publishing, and Z-Connections all in one pa
 
 ## External Memory Provider Interaction Rule
 
-Use the active external memory provider as working memory, not as the final source of truth.
+Use the active external memory provider as the agent's Quick Recall Activity Index and first recall surface, not as the final source of truth.
 
 - Use Hindsight for shared working memory across related agents or groups.
 - Use Mem0 for preferences, decisions, lessons learned, and handoff cues.
 - Use LanceDB for semantic recall and search across an agent's working memory.
-- Check the applicable provider first when recent context may prevent duplicate work, then verify important claims against live state and durable sources.
+- Before every meaningful assignment, research request, client interaction, system update, decision, handoff, or continuation of earlier work, recall related activity from the applicable provider first. Do not wait for the user to ask whether prior context exists.
+- During the same interaction, create or update one compact activity memory when meaningful work is assigned, important information or operating instructions are supplied, or the work's status changes. Record the subject, what happened, current status, agent or source, timestamp, authoritative location when one exists, and next action or handoff.
+- Save the quick-recall index even when no Memory Wiki, Notion, or GitHub artifact is required. A response such as `no memories were changed` is incorrect when meaningful context or instructions were received and should be remembered later.
+- Update an existing activity memory when practical instead of creating duplicates. Do not store full research, documents, transcripts, raw logs, secrets, trivial chatter, disposable calculations, or redundant copies in the provider.
+- Verify the memory write or update succeeded before reporting completion. If it fails, report the memory-capture failure instead of implying the work is fully recorded.
+- Treat the provider as the first recall surface, not the highest authority. Verify current facts against live state and durable sources before acting or publishing.
 - Leave temporary context in working memory. Promote anything stable, reusable, operational, or worth future agent retrieval into the smallest suitable source-backed Memory Wiki artifact.
 - When Jack or other ZedBiz humans need to review, use, decide on, or act from the knowledge, also create or update the correct Z-Knowledge Notion record with its required properties and sources.
-- Do not copy raw conversations or full durable documents into an external provider. Store a compact memory or pointer and keep the reviewed artifact in Memory Wiki or Z-Knowledge.
 
 External memory may surface context, patterns, or prior decisions, but durable ZedBiz knowledge is not complete until it is promoted to the correct Memory Wiki artifact and, when human review or use is needed, the correct Z-Knowledge Notion record.
 
