@@ -1,6 +1,6 @@
 ---
 name: "zedbiz-knowledge-routing"
-description: "Decide where ZedBiz knowledge belongs before saving it, search before creating, and route to the right wiki or Notion destination."
+description: "Route every meaningful ZedBiz assignment, reusable finding, user-supplied durable fact, and uncaptured historical agent result into the correct Z-Knowledge Core and Memory Wiki location. Use for research, analysis, reviews, inspections, audits, lookups, comparisons, planning, recommendations, project work, deliverables, newly encountered entities, useful statements about people/businesses/tools/etc., and backfill discovered through recallâ€”even when the user does not say Z-Knowledge or ask to save it."
 metadata:
   short-description: Route ZedBiz knowledge to wiki or Notion
 ---
@@ -11,6 +11,10 @@ metadata:
 Decide where ZedBiz knowledge belongs before saving it.
 
 Use this skill when research, facts, decisions, client context, strategy, or reusable business knowledge might need to be stored.
+
+Do not treat storage as optional. Every meaningful assignment or newly discovered durable entity must be routed into Z-Knowledge and the Memory Wiki. The user's wording does not control capture: `analyze`, `review`, `look at`, `check`, `inspect`, `figure out`, `compare`, `audit`, `plan`, and equivalent instructions all trigger the same routing duty.
+
+Meaningful facts stated by the user are also capture events. Update the owning entity's foundational Brief and Wiki mirror even if no action verb was used. When historical agent work is recalled and its paired records are missing, backfill them using the original date, agent, sources, and an honest record-created date.
 
 ## Search Before Create
 Before creating durable records, check whether the topic already exists in the relevant wiki and Notion system.
