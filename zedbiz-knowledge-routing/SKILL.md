@@ -35,6 +35,14 @@ For client companies or client businesses, use the Business Core Master Database
 
 Route by the durable subject, not by the activity used to learn about it. Research on a tool belongs in Tools; research on a person belongs in People; research on a business belongs in Business; research on a website belongs in Websites. Use the Research Core only when the research project, investigation, comparison, or cross-topic evidence package is itself the durable subject and no more specific Core owns it.
 
+Treat routing and Page-Type as separate decisions:
+
+- Destination database answers: "What durable subject owns this record?"
+- Page-Type answers: "What kind of page is being created about that subject?"
+- A `Research` Page-Type may correctly live in Tools, People, Business, Websites, or another subject-owning database.
+- Never route to the Research database merely because research was performed or the Page-Type is `Research`.
+- Before handing off to publishing, state both decisions explicitly: `Destination Database: ...` and `Page-Type: ...`.
+
 ## External Memory Provider Interaction Rule
 
 Use the active external memory provider as the agent's Quick Recall Activity Index and first recall surface, not as the final source of truth.
