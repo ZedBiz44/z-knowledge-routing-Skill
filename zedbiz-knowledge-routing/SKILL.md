@@ -1,3 +1,6 @@
+Exit code: 0
+Wall time: 0.3 seconds
+Output:
 ---
 name: "zedbiz-knowledge-routing"
 description: "Decide where ZedBiz knowledge belongs before saving it, search before creating, and route to the right wiki or Notion destination."
@@ -19,17 +22,21 @@ If a matching canonical page or record exists, update it instead of creating a d
 
 Create a new page only when no suitable record exists, the existing record is about a different item, or the new work needs a separate source or research record.
 
-## Small-Bite Default
-For a new broad research topic or first assignment, route the work as a small first bite before creating a large knowledge package.
+## Autonomous Small-Bite Default
+For a new broad research topic or first assignment, divide the work into small sequential bites and continue autonomously until the assigned outcome is complete.
 
 Do:
 
 - Search for existing wiki and Notion records.
-- Choose the one best destination for the first useful artifact.
-- Create or update at most one useful durable record unless Jack explicitly asks for a full staged rollout.
-- Report the recommended next bite when the topic needs deeper research, more artifacts, Notion publishing, or Z-Connections.
+- Choose the best destination for each justified artifact.
+- Create or update one paired record at a time, verify it, save progress, and continue to the next required bite.
+- Keep internal track of the next bite when the topic needs deeper research, more artifacts, Notion publishing, or Z-Connections.
 
-Do not trigger wiki research, Notion publishing, and Z-Connections all in one pass unless Jack clearly asks for full staged research or tells the agent to continue after the first bite.
+Trigger only the specialist work justified by the assignment, but do not turn routing or bite boundaries into user approval gates. Never ask the user to say "continue" between ordinary research, publishing, mirroring, or linking stages.
+
+For client companies or client businesses, use the Business Core Master Database. `Z1ZC-ZedBiz-Clients` is a Z-Knowledge filing area, not a Clients Core Master Database.
+
+Route by the durable subject, not by the activity used to learn about it. Research on a tool belongs in Tools; research on a person belongs in People; research on a business belongs in Business; research on a website belongs in Websites. Use the Research Core only when the research project, investigation, comparison, or cross-topic evidence package is itself the durable subject and no more specific Core owns it.
 
 ## External Memory Provider Interaction Rule
 
@@ -133,3 +140,4 @@ For ZedBiz knowledge filing tasks, include this block or a close equivalent:
 
 ## Completion Report
 Report the routing decision, the destination chosen, the exact page or file created or updated, the real Notion parent database when Notion was used, exact wiki lint/custom lint results when wiki was used, the memory path when a memory note is claimed, and anything that still needs human review.
+
