@@ -33,11 +33,22 @@ Trigger only the specialist work justified by the assignment, but do not turn ro
 
 For client companies or client businesses, use the Business Core Master Database. `Z1ZC-ZedBiz-Clients` is a Z-Knowledge filing area, not a Clients Core Master Database.
 
-Route by the durable subject, not by the activity used to learn about it. Research on a tool belongs in Tools; research on a person belongs in People; research on a business belongs in Business; research on a website belongs in Websites. Use the Research Core only when the research project, investigation, comparison, or cross-topic evidence package is itself the durable subject and no more specific Core owns it.
+Treat Master Content Databases as encapsulating entities or operating contexts. Route each output to the entity or initiative that owns and will use it, not automatically to the type of source examined.
+
+Determine routing in this order:
+
+- Identify the requested deliverable and intended use.
+- Identify the owning entity or initiative: person, business, website, venture, campaign, tool, or another context.
+- Select that owner's Master Content Database.
+- Select the Page-Type separately.
+
+A website used as evidence does not automatically mean Websites. A review of how Emily Hirsh portrays herself on her website belongs to `People / Website`; a standalone record about managing `embodiedmarketing.com` as a web property belongs to Websites. Content ideas about Emily belong to `People / Content`; content ideas intended for an existing affiliate venture belong to `Ventures / Content`.
+
+For a generic request to research an entity without definitive output criteria, search for the entity's foundational Brief. Create it if absent or update it when appropriate. Use a more specific Page-Type when the user requests a specific deliverable. Use the Research Core only when the investigation itself is the encapsulating entity and no person, business, website, venture, tool, or other operating context owns it.
 
 Treat routing and Page-Type as separate decisions:
 
-- Destination database answers: "What durable subject owns this record?"
+- Destination database answers: "Which encapsulating entity or initiative owns and will use this output?"
 - Page-Type answers: "What kind of page is being created about that subject?"
 - A `Research` Page-Type may correctly live in Tools, People, Business, Websites, or another subject-owning database.
 - Never route to the Research database merely because research was performed or the Page-Type is `Research`.
