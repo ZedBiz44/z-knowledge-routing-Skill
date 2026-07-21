@@ -1,6 +1,3 @@
-Exit code: 0
-Wall time: 0.3 seconds
-Output:
 ---
 name: "zedbiz-knowledge-routing"
 description: "Decide where ZedBiz knowledge belongs before saving it, search before creating, and route to the right wiki or Notion destination."
