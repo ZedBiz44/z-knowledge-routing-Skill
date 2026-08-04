@@ -1,0 +1,5 @@
+interface:
+  display_name: "Knowledge Routing"
+  short_description: "Choose the right owner, destination, and record type"
+  default_prompt: "Use $z-knowledge-routing to select the authoritative destination and record type for this knowledge."
+

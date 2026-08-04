@@ -1,7 +1,0 @@
-interface:
-  display_name: "ZedBiz Knowledge Routing"
-  short_description: "Route ZedBiz knowledge to wiki or Notion"
-  default_prompt: "Use $zedbiz-knowledge-routing to decide where this ZedBiz knowledge should be saved."
-
-policy:
-  allow_implicit_invocation: true
