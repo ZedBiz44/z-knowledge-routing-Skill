@@ -21,3 +21,7 @@ Use the organization's provider inventory to identify the active memory system a
 Do not route by the activity verb alone. Research can belong with a person, client, tool, campaign, website, project, or another owner.
 
 Return the selected owner, destination, record type, supporting rationale, and any ambiguity that requires review.
+
+## Governance and Operational Records
+
+The authoritative technical copy and current deployment evidence are maintained in the [ZedBiz source repository](https://github.com/ZedBiz44/z-knowledge-routing-Skill). Keep implementation, security and rollback, validation, and pilot records in its `docs/` directory. Those operational records are not runtime instructions and are excluded from the generated package.
