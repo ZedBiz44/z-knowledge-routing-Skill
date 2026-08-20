@@ -20,6 +20,18 @@ Use the organization's provider inventory to identify the active memory system a
 
 Do not route by the activity verb alone. Research can belong with a person, client, tool, campaign, website, project, or another owner.
 
+## Verify The Active Destination
+
+Before finalizing a route that depends on a live runtime, confirm the destination that the agent can actually write to and retrieve from.
+
+- Distinguish the authoritative storage location from retrieval mirrors, episodic memory, human-facing publication, and temporary working folders.
+- Use the live status command, schema, connector, provider inventory, or implementation profile that governs the target environment.
+- Confirm both write path and retrieval path when the assignment requires future agent use.
+- Mark the route as proposed or blocked when the active destination cannot be confirmed.
+- Keep paths and provider names environment-specific. Avoid carrying a VPS1 shared-wiki assumption into VPS2, VPS3/Hermes, Rocky/VPS4, or unfamiliar storage providers.
+
+For support-documentation ingestion, route VPS1 shared-wiki OpenClaw assignments to `z-support-doc-ingestion`. Route VPS2, VPS3/Hermes, Rocky/VPS4, agent-local wiki setups, mirrored wiki setups, custom knowledge stores, or unfamiliar storage providers to `z-agent-knowledge-mapper`.
+
 Return the selected owner, destination, record type, supporting rationale, and any ambiguity that requires review.
 
 ## Governance and Operational Records
