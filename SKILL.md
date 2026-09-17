@@ -7,6 +7,9 @@ description: Select the authoritative home and record type for durable knowledge
 
 Use when durable knowledge could plausibly belong in more than one database, collection, or knowledge layer.
 
+## ChatGPT and Codex
+Read [native workspace routing](references/chatgpt-codex.md) when operating in ChatGPT or Codex. If the user already names a valid destination, verify it without reopening the routing decision.
+
 ## Routing Order
 
 - Identify who or what owns and will use the knowledge. That selects the database or collection.
