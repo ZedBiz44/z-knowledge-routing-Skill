@@ -37,6 +37,10 @@ For support-documentation ingestion, route VPS1 shared-wiki OpenClaw assignments
 
 Return the selected owner, destination, record type, supporting rationale, and any ambiguity that requires review.
 
+## Close Out Source Working Copies
+
+When the workflow downloads or processes sources, the skill doing that work owns cleanup. Verify the durable record, source links and retained evidence in their approved destinations. Then clear only disposable copies from that job’s scratch folder. Keep unique evidence and files still needed for review or follow-up.
+
 ## Governance and Operational Records
 
 The authoritative technical copy and current deployment evidence are maintained in the [ZedBiz source repository](https://github.com/ZedBiz44/z-knowledge-routing-Skill). Keep implementation, security and rollback, validation, and pilot records in its `docs/` directory. Those operational records are not runtime instructions and are excluded from the generated package.
