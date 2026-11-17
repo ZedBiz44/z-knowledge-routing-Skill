@@ -23,6 +23,18 @@ Use the organization's provider inventory to identify the active memory system a
 
 Do not route by the activity verb alone. Research can belong with a person, client, tool, campaign, website, project, or another owner.
 
+## ZedBiz Knowledge-Lane and Topic Selection
+
+For governed ZedBiz records, read the Knowledge-Lane and Topic Identifier sections of [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) before proposing an allocation.
+
+- Choose the primary Z-Knowledge-Key and verify its assigned Knowledge-Lane range in the live allocator catalogue. The four-character key selects the range. Its two-character Knowledge-Family starts the Z-Code.
+- Find the Name-Key and Knowledge-Lane in [Z-Code-Knowledge-Lane-Registry](https://app.notion.com/p/37ba3e33d581833e8c2781d032f4c6e5) and confirm them with the allocator. Reuse the named lane for the same client, prospect, product, venture, resort or tourism item, AI model, or recurring work area, following the SOP's lane rules.
+- For a new lane, check for alternate names and aliases first. Give the allocator the proposed Name-Key and the selected Z-Knowledge-Key. The allocator assigns the next available number in that key's range when authorized. Explain what belongs in the lane if its scope is unclear.
+- Within that lane, search [Z-Code-Topic-Registry](https://app.notion.com/p/90ea3e33d58182f1993501fa6e50236f) and the allocator for the Topic-Name. Use the `Topic-Identity` field in Notion for the readable Topic-Name. Check related subjects before proposing a new topic.
+- Reuse a matching Topic-Identifier for another Brief, plan, or other page about the same subject. For a distinct subject in the same lane, propose a separate Topic-Name and keep the lane's Name-Key. The allocator assigns the next Topic-Identifier in that lane, starting at `100001`.
+- The Page-Name uses the lane's Name-Key, the page's Page-Type, and its Descriptor. Use the Descriptor to distinguish pages. For example, the Trish account and website Briefs share the Name-Key `Trish-Lindsey-RVT-Services` and belong to the two topics `Business Overview` and `Website`.
+- For a review-only batch, return the proposed Name-Key, lane, Topic-Name, existing Topic-Identifier if known, Page-Type, Page-Name, and evidence in the requested Results location. Mark new numbers pending allocation. Review itself does not reserve, move, or publish a code.
+
 ## Verify The Active Destination
 
 Before finalizing a route that depends on a live runtime, confirm the destination that the agent can actually write to and retrieve from.
