@@ -23,6 +23,15 @@ Use the organization's provider inventory to identify the active memory system a
 
 Do not route by the activity verb alone. Research can belong with a person, client, tool, campaign, website, project, or another owner.
 
+## ZedBiz Knowledge-Lane and Topic Selection
+
+For governed ZedBiz records, read the Knowledge-Lane and Topic Identifier sections of [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) before proposing an allocation.
+
+- Select the primary Z-Knowledge-Key and verify its approved lane in the live allocator catalogue. For the keys governed by one lane per client, prospect, product, venture, resort or tourism item, or AI model, look for the lane of that specific subject first. For keys organized by recurring work areas, look for the named area. If the required lane is missing, report the proposed lane and what belongs there for review.
+- Within that lane, search the destination database, Z-Code Topic Registry, and allocator before proposing a Name-Key. Check related names and aliases. If the subject matches, reuse its Name-Key and Topic Identifier. Another report, brief, or plan about the same topic can share that identity. If there is a genuinely different subject, propose a concise dash-separated Name-Key using the SOP.
+- The agent selects the subject and Name-Key. The allocator assigns a new Topic Identifier and record suffix when authorized. Report an existing identifier exactly as returned. For a new topic, report that its number is pending allocation. Refer a conflicting match in another family or lane for review.
+- For a review-only batch, return the recommended lane, topic name, Page-Type, and evidence in the requested Results location. The review itself does not reserve, move, or publish a code.
+
 ## Verify The Active Destination
 
 Before finalizing a route that depends on a live runtime, confirm the destination that the agent can actually write to and retrieve from.
