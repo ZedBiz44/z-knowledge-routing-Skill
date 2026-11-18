@@ -1,5 +1,5 @@
 # ChatGPT and Codex routing
-- Keep technical code, configurations, prompts, skills, and technical issue evidence in the named GitHub source.
+- Keep technical code, configuration, executable skill source and technical issue evidence in the named GitHub source. Maintained SOPs, human-facing prompts and their review workflows belong in Notion; do not mirror them into GitHub.
 - Keep ZedBiz operational guidance and durable business knowledge in the approved Notion record; use the current schema and existing authoritative record.
 - Keep business files and approved exports in the assigned Google Drive project home. Use z-files-folders when available to verify placement and naming.
 - Keep assigned work and progress in Asana through the authority appropriate to the task.
