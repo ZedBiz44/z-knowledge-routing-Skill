@@ -2,6 +2,15 @@
 
 This repository is the technical source of truth for `z-knowledge-routing`, which selects the authoritative home and record type for durable knowledge when the destination is not already clear.
 
+Do not use this skill to override a known approved destination or to create records without authorization. Keep secrets out of broad shared stores; routing does not grant publication approval.
+
+## Maintained Notion SOP
+
+- [Z-Knowledge-Routing-Skill-SOP](https://app.notion.com/p/3b2a3e33d581811889f0f045580f1302)
+
+Notion maintains the operating SOP; this repository maintains the skill files and supporting resources. Read the complete current skill folder, including the references required by the task. GitHub publication does not prove installation or a live runtime test.
+
+
 ## When to Use This Skill
 
 - A durable fact, decision, procedure, research result, or operating record needs an authoritative destination.
