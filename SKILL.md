@@ -23,6 +23,19 @@ Use the organization's provider inventory to identify the active memory system a
 
 Do not route by the activity verb alone. Research can belong with a person, client, tool, campaign, website, project, or another owner.
 
+## ZedBiz Quick Swipes and Subject Records
+
+Read [Content-Master-Databases](https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3) and the [Record SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) for the current destination and role. Resolve source identity from the live index, not an old Marketing-Swipes or Quick Captures label.
+
+- Small source examples, posts, hooks and snippets belong in Quick Swipes when that is their intended use. Codes there are optional indefinitely; do not require numeric lane/topic checks merely to file the swipe.
+- A tool's main homepage belongs with the tool; a person's main profile belongs with the person. Articles, posts and sales examples about them may remain swipes. The owning subject and requested result select the actual home.
+- Three or more distinct entries about one verified subject trigger the approved subject-record workflow: search and reuse a suitable People, Tools, Business or Ventures record first, or create a useful authorized record with supported facts. Unknown identity or insufficient substance is a reported gap, not a placeholder or invented entity.
+- Use direct relations for authors and ordinary subject links. Use Z-Connections only when the relationship needs its own useful explanation.
+- Knowledge-Library collections may copy useful material with source links while preserving the original swipes. A new substantive collection gets its own governed code or outside-agent handoff; its source snippets do not.
+- An authorized move out of Quick Swipes applies the destination's normal fields and code rules. Preserve the original URL, Creator and existing code where applicable; a relation or status change alone is not a move.
+
+The lane/topic allocation section below applies when governed allocation is needed. Outside agents without allocator access follow the publishing skill's authorized handoff rather than inventing numbers.
+
 ## ZedBiz Knowledge-Lane and Topic Selection
 
 For governed ZedBiz records, read the Knowledge-Lane and Topic Identifier sections of [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) before proposing an allocation.
@@ -59,4 +72,3 @@ When the workflow downloads or processes sources, the skill doing that work owns
 ## Governance and Operational Records
 
 The authoritative technical copy and current deployment evidence are maintained in the [ZedBiz source repository](https://github.com/ZedBiz44/z-knowledge-routing-Skill). Keep implementation, security and rollback, validation, and pilot records in its `docs/` directory. Those operational records are not runtime instructions and are excluded from the generated package.
-
